@@ -184,7 +184,7 @@ export default async function Home() {
                 </Link>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                {cat.posts.map((article, idx) => (
+                {cat.posts.map((article: any, idx: number) => (
                   <Link key={article.id} href={`/article/${article.slug}`} className={`group block ${idx === 0 ? 'md:col-span-2' : ''}`}>
                     <div className={`relative w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-4 ${idx === 0 ? 'aspect-video' : 'aspect-[4/3]'}`}>
                       {article.cover_image_url && (
